@@ -1,22 +1,5 @@
-# Deploy Your Netlify Site in China
+# 21YunBox build plugin (replaced)
 
-This Netlify Build Plugin is developed and powered by [21YunBox][1], and it helps you deploy your site to in-china Edge, and this plugin enables your site to load fast in mainland China.
+This plugin has been replaced by [21YunBox China Optimizer](https://www.npmjs.com/package/@21yunbox/netlify-plugin-china-optimizer). It no longer uploads anything. Please remove it from your project's build plugins, or delete its `[[plugins]]` entry from `netlify.toml`.
 
-
-## Usage
-You can install this plugin in the Netlify UI from this direct in-app installation link or the [Plugins directory](https://app.netlify.com/plugins).
-
-For file-based installation, add the following lines to your **netlify.toml** file:
-
-```toml
-[[plugins]]
-package = "@21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn"
-```
-
-To complete file-based installation from your project's base directory, use npm, yarn, or any other Node.js package manager to add the plugin to devDependencies in `package.json`.
-
-```
-npm install -D @21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn
-```
-
-[1]: https://www.21cloudbox.com/
+To run your site in mainland China, get started here: https://www.netlify.com/integrations/21yunbox/china-optimizer/
