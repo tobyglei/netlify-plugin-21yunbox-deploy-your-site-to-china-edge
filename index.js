@@ -1,5 +1,5 @@
 /*
-21YunBox build plugin, version 1.1.0: the final version.
+21YunBox build plugin, version 1.1.1: the final version.
 
 This plugin has been replaced by 21YunBox China Optimizer
 (@21yunbox/netlify-plugin-china-optimizer). This version no longer uploads
@@ -15,9 +15,10 @@ const DETAILS = [
   'delete its [[plugins]] entry from netlify.toml.',
   '',
   'To run this site in mainland China, get started with 21YunBox China',
-  'Optimizer. We handle the ICP filing, and the 21YunBox Optimizer, an overlay',
-  'on your existing Netlify site, delivers it inside China:',
-  'https://www.netlify.com/integrations/21yunbox/china-optimizer/',
+  'Optimizer, a fully managed service: 21YunBox delivers your Netlify site',
+  'from inside China and runs the ICP filing with your company or partner there:',
+  // Netlify renders this text as Markdown: <URL> becomes a link, a bare URL doesn't.
+  '<https://www.netlify.com/integrations/21yunbox/china-optimizer/>',
 ].join('\n');
 
 export const onSuccess = function ({ utils }) {
