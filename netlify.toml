@@ -1,0 +1,10 @@
+# Test site for @21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn 1.1.0,
+# the final version: it only shows a "replaced" notice in the deploy summary.
+# The version is pinned in package.json, because the Netlify plugins directory
+# still points at 1.0.7 (see netlify/plugins#1530).
+[build]
+  publish = "public"
+  command = "echo 'Static test page, nothing to build'"
+
+[[plugins]]
+  package = "@21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn"
