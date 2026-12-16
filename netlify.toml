@@ -7,4 +7,4 @@
   command = "echo 'Static test page, nothing to build'"
 
 [[plugins]]
-  package = "@21yunbox/netlify-plugin-21yunbox-deploy-to-china-cdn"
+  package = "./plugins/old-plugin" # 1.1.1 before it is published to npm
